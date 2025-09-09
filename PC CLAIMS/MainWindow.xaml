@@ -1,0 +1,31 @@
+﻿<Window x:Class="PC_CLAIMS.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PC_CLAIMS"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <StackPanel  Margin="10">
+            <TextBlock Text="Program Coordinator" FontSize="18"   FontWeight="Bold" HorizontalAlignment="Center" />
+
+            <TextBlock TextWrapping="Wrap" Text="PC ID:"  />
+            <TextBox TextWrapping="Wrap" Text="" Width="120"/>
+
+            <TextBlock TextWrapping="Wrap" Text="Department:"  />
+            <TextBox TextWrapping="Wrap" Text="" Width="120"/>
+
+            <TextBlock Text="Claim Details:" FontWeight="SemiBold"/>
+            <TextBox Text="(Claim details will appear here...)" 
+                  IsReadOnly="True" />
+
+            <TextBlock Text="Verify Claim:" FontWeight="SemiBold"/>
+            <CheckBox Content="TRUE"/>
+            <CheckBox Content="FALSE"/>
+
+            <Button Content="submit Claim"/>
+
+        </StackPanel>
+    </Grid>
+</Window>
